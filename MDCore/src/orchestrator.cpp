@@ -1,23 +1,23 @@
-#include "core/core.hpp"
+#include "core/orchestrator.hpp"
 
 #include <iostream>
 
 namespace MDCore
 {
-    Core::Core() {
+    Orchestrator::Orchestrator() {
         std::cout << "Core constructed.\n";
     }
 
-    bool Core::init() {
+    bool Orchestrator::init() {
         std::cout << "Initializing MonoDeck...\n";
         return true;
     }
 
-    void Core::run() {
+    void Orchestrator::run() {
         std::cout << "MonoDeck is running.\n";
     }
 
-    void Core::shutdown() {
+    void Orchestrator::shutdown() {
         std::cout << "Shutting down MonoDeck.\n";
     }
 }

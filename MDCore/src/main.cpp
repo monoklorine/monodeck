@@ -1,7 +1,7 @@
-#include "core/core.hpp"
+#include "core/orchestrator.hpp"
 
 int main() {
-    MDCore::Core core;
+    MDCore::Orchestrator core;
 
     if(!core.init())
         return 1;

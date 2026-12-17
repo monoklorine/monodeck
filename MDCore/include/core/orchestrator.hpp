@@ -2,9 +2,9 @@
 
 namespace MDCore 
 {
-    class Core 
+    class Orchestrator 
     {
-        public: Core();
+        public: Orchestrator();
 
         bool init();
         void run();
